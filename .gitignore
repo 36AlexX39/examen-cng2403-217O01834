@@ -1,0 +1,15 @@
+
+# Archivos temporales
+*.tmp
+*.log
+~$*
+
+# Credenciales y variables de entorno
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
